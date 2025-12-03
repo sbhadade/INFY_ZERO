@@ -43,4 +43,4 @@ python -m vllm.entrypoints.openai.api_server --model meta-llama/Llama-2-7b-hf
 ollama serve
 
 # Run INFY_ZERO
-python infy_zero.py
+python infy_zero_main.py
